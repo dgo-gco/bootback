@@ -60,3 +60,25 @@ Run from the project directory with `python3 -m http.server 1998`, then open `ht
 Historical design reference: Windows 7 was available before the 2010 setting, with a redesigned taskbar and translucent desktop styling: https://news.microsoft.com/source/2009/10/22/microsoft-simplifies-the-pc-with-windows-7/
 
 Validation: Chrome interaction checks cover all three years, switching years, independent browser tabs, saved sticky notes, safe social-post rendering, likes, comments, reload persistence, deletion, desktop hide/restore, music playback, and mobile-tip dismissal. Desktop and 390px mobile layouts were visually inspected.
+
+## 1990 — the first Web
+
+Choose **Year → 1990** from any desktop, or open `1990.html`. It has its own `1990.html`, `1990.css` and `1990.js`, sharing only the Year/mobile helper with the other editions.
+
+This is a NeXT-inspired graphical desktop, not a Windows theme or terminal browser. The original WorldWideWeb was a graphical browser/editor. The line-mode browser belongs to the following year and is deliberately not included in this 1990 setting.
+
+- Navigate an original, locally written collection about hypertext, the proposal, the browser/editor and servers. These explanatory documents are not archival copies of the original pages.
+- Desktop links use double-click by default. A single click selects a reference, Enter follows a focused link, and optional single-click mode is available. Phones use a single tap.
+- Document → Open by reference accepts local names (`home`, `hypertext`, `proposal`, `browser`, `server`, `help`, `draft`) and the mapped CERN-style addresses shown in the UI. No external URLs are fetched by the simulated browser.
+- Back and Forward track completed document loads. Stop cancels a pending simulated transfer and restores the last completed document.
+- Slow simulation is an optional, illustrative two-second transfer with a progress meter and monitor log. It is not a historical benchmark or a real network trace. Choose Instant to remove the added wait; the preference is saved.
+- Edit drafts, preview them safely as text, save in a separate 1990 storage namespace, and export `.txt` files. The plain-text editor is a simplified interpretation of the original browser/editor.
+- Find highlights text and cycles through matches. View HTML source displays the recreated document markup.
+- Use the dock or application menu to reopen hidden windows and access Year. Four year choices use a two-column layout for mobile readability.
+
+Historical references:
+- https://worldwideweb.cern.ch/ — CERN's reconstruction of the original browser.
+- https://worldwideweb.cern.ch/worldwideweb/ — menus, document editing and double-click link interaction.
+- https://home.cern/science/computing/the-birth-of-the-web/short-history-web/ — the first browser and server were running by the end of 1990.
+
+Validation: Chrome checks passed for initial loading, transfer completion/cancellation, superseded requests, single-click selection, double-click navigation, keyboard-compatible activation, back/forward history, full references, unsupported references, search, safe draft rendering, persistence, HTML source, mobile tap navigation, and travel to later years. All other editions still render and link back to 1990. Desktop and 390px mobile screenshots were inspected.
